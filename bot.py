@@ -3,9 +3,9 @@ import sqlite3
 import telebot
 from telebot import types
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "ដាក់_TOKEN_របស់_BotFather_នៅទីនេះ")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9077028359:AAEBbXxzdmJ4iEkPk33LqG9ql8OPxQX3vAk")
 ADMIN_USERNAME = "lavpnff"
-ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
+ADMIN_ID = int(os.getenv("ADMIN_ID", "9076639292"))
 
 if not BOT_TOKEN or "ដាក់_TOKEN" in BOT_TOKEN:
     print("❌ សូមដាក់ BOT_TOKEN ជាមុនសិន!")
